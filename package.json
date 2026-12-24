@@ -1,0 +1,16 @@
+{
+  "name": "auftrag-suite-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ausgewählte, lokal ausführbare Codebeispiele aus Auftrag-Suite",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "3.2.7",
+    "@types/node": "22.19.19"
+  }
+}
